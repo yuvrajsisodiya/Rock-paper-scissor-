@@ -1,0 +1,4 @@
+@import "tailwindcss";
+.dynamicColor:hover{
+    background-color:rgb(143, 221, 239);
+}
